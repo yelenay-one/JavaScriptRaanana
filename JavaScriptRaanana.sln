@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Raanana", "Raanana", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		Raanana1055Account_main.js = Raanana1055Account_main.js
+		Raanana1055Avira_main_library.js = Raanana1055Avira_main_library.js
+		Raanana1055Dganim_main.js = Raanana1055Dganim_main.js
+		Raanana1055Hatima_for_change.js = Raanana1055Hatima_for_change.js
+		Raanana1055Hatima_main_library.js = Raanana1055Hatima_main_library.js
+		Raanana1055KartisRehev_main.js = Raanana1055KartisRehev_main.js
+		Raanana1055NewInvoice_main_library.js = Raanana1055NewInvoice_main_library.js
+		Raanana1055OldInvoice_main_library.js = Raanana1055OldInvoice_main_library.js
+		Raanana1055Product_main_libray.js = Raanana1055Product_main_libray.js
+		Raanana1055Recieve_transfer_form.js = Raanana1055Recieve_transfer_form.js
+		Raanana1055Supplier.js = Raanana1055Supplier.js
+		Raanana1055Teuna_main_library.js = Raanana1055Teuna_main_library.js
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{02EA681E-C7D8-13C7-8484-4AC65E1B71E8} = {8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3F08CB15-435D-4E01-B696-8BD3CCA17A7D}
+	EndGlobalSection
+EndGlobal
